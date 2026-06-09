@@ -1,0 +1,313 @@
+.hdr{
+    display: flex;
+    background-color: rgb(13, 13, 125);
+    border-radius: 5px;
+    height: 30px;
+}
+.para{
+    color: rgb(188, 193, 197);
+    font-size: small;
+}
+#email{
+    margin-left: 90px;
+    margin-top: 9px;
+}
+#phone{
+    margin-left: 10px;
+    margin-top: 9px;
+}
+.fa-envelope{
+    margin-right:7px;
+    font-size: smaller;
+}
+.fa-phone-flip{
+    margin-right:8px;
+    font-size: smaller;
+}
+.fa-facebook{
+    margin-left:550px;
+    margin-top: 9px;
+    color: rgb(201, 218, 218);
+    font-size: small;
+    cursor: pointer;
+}
+.fa-instagram{
+    color: rgb(217, 227, 227);
+    margin-left: 15px;
+    margin-top: 9px;
+    font-size: small;
+    cursor: pointer;
+}
+.fa-twitter{
+    color: rgb(201, 222, 222);
+    margin-left: 15px;
+    margin-top: 9px;
+    font-size: small;
+    cursor: pointer;
+}
+.fa-linkedin{
+    color: rgb(207, 225, 225);
+    margin-left: 15px;
+    margin-top: 9px;
+    font-size: small;
+    cursor: pointer;
+}
+.navbar{
+    display: flex;
+    background-color: aliceblue;
+    height: 80px;
+    cursor: pointer;
+}
+.navbar h1{
+    margin-left: 85px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: green;
+    margin-top: 15px;
+}
+
+#home{
+    margin-top: 25px;
+    margin-left: 200px;
+    margin-right: 0px;
+    color: rgb(101, 100, 100);
+    display: flex;
+    gap: 20px;
+}
+#home:hover{
+    color: rgb(5, 165, 5);
+}
+.navbar a:hover{
+    color: rgb(5, 165, 5);
+}
+.navbar a{
+    margin-top: 25px;
+    margin-left: 80px;
+    margin-right: 0px;
+    color: rgb(101, 100, 100);
+    text-decoration: none; 
+}
+#two{
+    margin-left: 110px;
+    margin-top: 30px;
+    font-size: smaller;
+    
+}
+.navbar i{
+    margin-top: 30px;
+    margin-left: 30px;
+    font-size: smaller; 
+}
+img{
+    width: 1060px;
+}
+
+.after p{
+    text-align: center;
+}
+.inner{
+    display: flex;
+    gap: 100px;
+    margin-top: 50px;
+    height: 350px;
+}
+#first {
+    margin-left: 100px;
+}
+.card img{
+  width: 210px;
+  height: 210px;
+  border-radius: 50%;
+}
+#fast{
+    margin-left: 70px;
+}
+#month{
+    font-size: 40px;
+}
+.card h4{
+    margin-left: 80px;
+    margin-top: 10px;
+}
+.card button{
+    width: 40%;
+    height: 35px;
+    color: white;
+    margin-left: 65px;
+    background-color: rgb(44, 172, 44);
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+}
+.last{
+    background-color: rgb(209, 225, 230);
+    height: 700px;
+}
+.last p{
+    text-align: center;
+    margin-top: 30px;
+}
+#lst{
+    text-align: center;
+   padding-top: 50px;
+    font-size: xx-large;
+}
+.ok{
+    display: flex;
+}
+.second{
+    width: 27%;
+    height: 400px;
+    background-color: white;
+    margin-left: 50px;
+    height: 430px;
+    border-radius: 5px;
+    border-color: black;
+    border: solid;
+    border-width: 1px;
+    border-color: rgb(191, 188, 188);
+}
+.second img{
+    width: 100%;
+    height: 210px;
+}
+.second p{
+    margin-left: 20px;
+    margin-top: 4px;
+}
+.second h2{
+    margin-left: 20px;
+}
+
+#icon{
+ color: rgb(246, 246, 73);
+ margin-left: 20px;
+}
+#star{
+    color: rgb(246, 246, 73);
+}
+#solid{
+    color: rgb(246, 246, 73);
+}
+#grey{
+    color: rgb(173, 169, 169);
+}
+#no{
+    color: rgb(173, 169, 169);
+}
+#new{
+    color: rgb(246, 246, 73);;
+}
+.second p{
+    text-align: start;
+}
+#yes{
+    font-size: xx-large;
+}
+.list div{
+    margin-left: 130px;
+    display: inline-table;
+    cursor: pointer; 
+}
+.list p:hover{
+    color: green;
+}
+.heading{
+    display:flex;
+    gap: 160px;
+}
+.heading h3{
+    margin-left: 120px;
+}
+#info{
+    margin-left: 20px;
+}
+.all{
+    background-color: rgb(4, 4, 115);
+    color: rgb(192, 198, 203);
+}
+#face{
+    margin-left: 130px;
+}
+#in{
+    margin-left: 10px ;
+}
+.end {
+    height: 50px;
+    margin-top: 20px;
+}
+.end i{
+    font-size: larger;
+    border-radius: 50px;
+    border-color: aliceblue;
+}
+.end i:hover{
+    color: rgb(162, 146, 252);
+}
+.end input{
+    margin-left: 400px;
+    background-color: transparent;
+    border-color: rgb(174, 177, 178);
+    width: 180px;
+    height: 30px;
+    border-radius: 5px;
+    border-right: none;
+    color: aliceblue;
+}
+
+.end button{
+    width: 80px;
+    height: 35px;
+    border-radius: 5px;
+    border-left: none;
+    background-color: rgb(120, 216, 120);
+    color: white;
+}
+.finally{
+    background-color: rgb(3, 3, 75);
+    height: 60px;
+}
+.finally p{
+    margin-left: 100px;
+    font-size: medium;
+    padding-top: 20px;
+}
+.ecom{
+    width: 100%;
+    display: flex;
+    height: 370px;
+    background-color: rgb(240, 238, 238);
+}
+.headingsss , .headerImage{
+    width: 50%;
+}
+
+
+
+#bg{
+    height:310px;
+    width: 100%;
+ 
+}
+
+
+
+.ecom h1{
+    color: rgb(4, 150, 4);
+    margin-left: 40px;
+    margin-top: 90px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+.ecom p , h3{
+    margin-left: 40px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+
+.ecom p u{
+    color: rgb(2, 154, 2);
+    cursor: pointer;
+    
+    
+}
